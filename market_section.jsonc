@@ -1,0 +1,32 @@
+// Paste this block into ~/.config/fastfetch/config.jsonc between your
+// RESOURCES modules and the colour-dots modules. It is a fragment of the
+// "modules" array, not a complete config.
+"break",
+{
+    "type": "custom",
+    "format": "\u001b[1;32mMARKET\u001b[0m"
+},
+{
+    "type": "command",
+    "key": "All Ords",
+    "keyColor": "green",
+    "text": "python3 ~/.config/fastfetch/market_sparkline.py allords"
+},
+{
+    "type": "command",
+    "key": "S&P 500 ",
+    "keyColor": "green",
+    "text": "python3 ~/.config/fastfetch/market_sparkline.py sp500"
+},
+{
+    "type": "command",
+    "key": "NASDAQ  ",
+    "keyColor": "green",
+    "text": "python3 ~/.config/fastfetch/market_sparkline.py nasdaq"
+},
+{
+    "type": "command",
+    "key": "ATEC    ",
+    "keyColor": "green",
+    "text": "python3 ~/.config/fastfetch/market_sparkline.py atec"
+}
